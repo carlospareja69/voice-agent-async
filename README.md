@@ -1,4 +1,4 @@
-# Voice AI Agent Async
+# voice-agent-async
 
 ## Descripción
 Agente de voz en tiempo real usando Python y asyncio.
